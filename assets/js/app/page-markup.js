@@ -1,3 +1,4 @@
+import { benefitsSection } from '../sections/benefits.js';
 import { contactSection } from '../sections/contact.js';
 import { featuresSection } from '../sections/features.js';
 import { footerSection } from '../sections/footer.js';
@@ -20,6 +21,7 @@ export function pageMarkup({ languageLink } = {}) {
     <main id="main">
       ${heroSection()}
       ${overviewSection()}
+      ${benefitsSection()}
       ${featuresSection()}
       ${gallerySection()}
       ${journeySection()}

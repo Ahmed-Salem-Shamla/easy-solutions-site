@@ -1,0 +1,38 @@
+/* Benefits: six cards on why a personal website pays off */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.benefit {
+  display: grid;
+  align-content: start;
+  gap: 0.625rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.benefit h3 { font: 600 var(--text-lg) / 1.35 var(--font-display); }
+.benefit p { color: var(--ink-soft); }
+.benefit__icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-block-end: 0.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--field);
+  color: var(--on-field);
+}
+.benefit__icon .icon { width: 1.5rem; height: 1.5rem; }
+
+@media (max-width: 60rem) {
+  .benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 36rem) {
+  .benefits { grid-template-columns: minmax(0, 1fr); }
+}

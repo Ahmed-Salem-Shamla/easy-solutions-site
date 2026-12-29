@@ -27,6 +27,7 @@
 @import url("sections/header.css") layer(sections);
 @import url("sections/hero.css") layer(sections);
 @import url("sections/overview.css") layer(sections);
+@import url("sections/benefits.css") layer(sections);
 @import url("sections/features.css") layer(sections);
 @import url("sections/gallery.css") layer(sections);
 @import url("sections/journey.css") layer(sections);

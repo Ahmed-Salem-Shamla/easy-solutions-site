@@ -10,7 +10,7 @@ export function gallerySection() {
   const isFirst = (index) => index === 0;
 
   return html`
-    <section class="section" id="gallery" aria-labelledby="gallery-title">
+    <section class="section section--tinted" id="gallery" aria-labelledby="gallery-title">
       <div class="container">
         ${sectionHead('gallery')}
         <div class="gallery__bar">

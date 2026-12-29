@@ -67,6 +67,7 @@ Templates hold no text: they name a key (`data-i18n="hero.title"`) and `locales/
 | A color | `css/tokens.css`, as `light-dark(light value, dark value)` |
 | Add a screenshot | the image in `images/site` or `images/dashboard` (1600 × 640) and its `small/` folder (800 × 320), its id in `data/screenshots.js`, its name in both locales |
 | The publish demo | `data/publish-demo.js` |
+| Add a benefit card | its id and icon in `data/benefits.js` (icon from `icons/sprite.svg`), its title and text in both locales |
 | Add a feature | its id in `data/features.js`, its title and text in both locales |
 | Page title for search engines | `index.html`, and `meta.*` in both locales |
 
