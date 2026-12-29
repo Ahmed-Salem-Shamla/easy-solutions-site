@@ -55,6 +55,10 @@ export default {
   'benefits.trust.text': 'Reviews, certificates and posts show your skills before the first message, so the conversation starts with confidence.',
   'benefits.own.title': 'Yours to keep',
   'benefits.own.text': 'You own the content and decide how it looks. No platform rules, algorithm or account limits stand between you and your visitors.',
+  'benefits.safe.title': 'Never lose your work',
+  'benefits.safe.text': 'A social account can be hacked, closed or buried by new posts. Your website keeps every project, post and certificate safe, with backups.',
+  'benefits.grow.title': 'Grow your business',
+  'benefits.grow.text': 'More people who find you and trust you means more messages, more clients and more work, from a site that works for you day and night.',
 
   'features.title': 'What each side can do',
   'features.visitor': 'For visitors',

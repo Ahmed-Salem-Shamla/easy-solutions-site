@@ -6,4 +6,6 @@ export const BENEFITS = [
   { id: 'home', icon: 'home' },
   { id: 'trust', icon: 'badge' },
   { id: 'own', icon: 'key' },
+  { id: 'safe', icon: 'shield' },
+  { id: 'grow', icon: 'growth' },
 ];
