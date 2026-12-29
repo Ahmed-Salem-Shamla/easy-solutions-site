@@ -10,9 +10,6 @@ export function startLightbox() {
   document.querySelectorAll('[data-shot]').forEach((shot) => {
     shot.addEventListener('click', () => openShot(shot.dataset.shot));
   });
-  document.querySelectorAll('[data-open-shot]').forEach((chip) => {
-    chip.addEventListener('click', () => openShot(chip.dataset.openShot));
-  });
 
   dialog.addEventListener('click', (event) => {
     const moveButton = event.target.closest('[data-move]');

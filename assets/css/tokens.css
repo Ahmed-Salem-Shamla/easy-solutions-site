@@ -19,7 +19,6 @@
   /* Solid blue areas: hero, contact */
   --field: light-dark(#3a5bea, #2843b8);
   --field-raised: light-dark(#2f4fd8, #3452cc);
-  --field-deep: #111833;
   --on-field: #ffffff;
   --on-field-soft: #e0e7ff;
   --on-field-line: rgb(255 255 255 / 0.36);

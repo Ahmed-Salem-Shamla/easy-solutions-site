@@ -1,7 +1,6 @@
 import {
   DASHBOARD_SCREENS, DEVICE_STEPS, FIRST_STEP, SITE_SCREENS,
 } from '../data/publish-demo.js';
-import { SYSTEM_NODES } from '../data/structure.js';
 import { html } from '../utils/html.js';
 import { screenshotImage } from './screenshot-image.js';
 
@@ -28,16 +27,12 @@ const device = (modifier, steps, content) => {
   `;
 };
 
-/** The dashboard, website and API that the publish demo brings into focus. */
+/** The dashboard and website that the publish demo brings into focus. */
 export function devicePreview() {
   return html`
     <div class="devices" id="publish-demo-devices" aria-hidden="true">
       ${device('browser', DEVICE_STEPS.dashboard, DASHBOARD_SCREENS.map(screen('dashboard', DASHBOARD_SIZES)))}
       ${device('site', DEVICE_STEPS.site, SITE_SCREENS.map(screen('site', SITE_SIZES)))}
-      ${device('api', DEVICE_STEPS.api, html`
-        <strong>${SYSTEM_NODES.api.technology} API</strong>
-        <span>${SYSTEM_NODES.database.technology}</span>
-      `)}
     </div>
   `;
 }

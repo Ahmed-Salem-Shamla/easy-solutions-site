@@ -7,7 +7,6 @@ import { heroSection } from '../sections/hero.js';
 import { journeySection } from '../sections/journey.js';
 import { lightboxDialog } from '../sections/lightbox.js';
 import { overviewSection } from '../sections/overview.js';
-import { structureSection } from '../sections/structure.js';
 import { html } from '../utils/html.js';
 
 /**
@@ -21,7 +20,6 @@ export function pageMarkup({ languageLink } = {}) {
     <main id="main">
       ${heroSection()}
       ${overviewSection()}
-      ${structureSection()}
       ${featuresSection()}
       ${gallerySection()}
       ${journeySection()}

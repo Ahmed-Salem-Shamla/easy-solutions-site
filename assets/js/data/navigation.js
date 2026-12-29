@@ -1,2 +1,2 @@
 /** Section ids, in page order. Text: nav.<id> */
-export const NAVIGATION = ['overview', 'structure', 'features', 'gallery', 'journey', 'contact'];
+export const NAVIGATION = ['overview', 'features', 'gallery', 'journey', 'contact'];

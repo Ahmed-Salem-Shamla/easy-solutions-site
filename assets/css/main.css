@@ -6,7 +6,6 @@
 @import url("base.css") layer(base);
 
 @import url("components/button.css") layer(components);
-@import url("components/chip.css") layer(components);
 @import url("components/container.css") layer(components);
 @import url("components/device-preview.css") layer(components);
 @import url("components/icon.css") layer(components);
@@ -28,7 +27,6 @@
 @import url("sections/header.css") layer(sections);
 @import url("sections/hero.css") layer(sections);
 @import url("sections/overview.css") layer(sections);
-@import url("sections/structure.css") layer(sections);
 @import url("sections/features.css") layer(sections);
 @import url("sections/gallery.css") layer(sections);
 @import url("sections/journey.css") layer(sections);

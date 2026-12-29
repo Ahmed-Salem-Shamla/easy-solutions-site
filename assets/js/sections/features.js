@@ -5,7 +5,7 @@ import { html } from '../utils/html.js';
 
 export function featuresSection() {
   return html`
-    <section class="section" id="features" aria-labelledby="features-title">
+    <section class="section section--tinted" id="features" aria-labelledby="features-title">
       <div class="container">
         ${sectionHead('features', { hasLead: false })}
         ${FEATURE_GROUPS.map(featureGroup)}

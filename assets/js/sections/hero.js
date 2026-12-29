@@ -10,7 +10,7 @@ export function heroSection() {
           <h1 id="hero-title" data-i18n="hero.title"></h1>
           <p class="hero__lead" data-i18n="hero.lead"></p>
           <div class="button-row">
-            <a class="button button--accent" href="#structure" data-i18n="hero.structure"></a>
+            <a class="button button--accent" href="#contact" data-i18n="hero.contact"></a>
             <a class="button button--ghost" href="#gallery" data-i18n="hero.gallery"></a>
           </div>
         </div>

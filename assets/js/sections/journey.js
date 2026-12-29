@@ -5,7 +5,7 @@ import { html } from '../utils/html.js';
 
 export function journeySection() {
   return html`
-    <section class="section" id="journey" aria-labelledby="journey-title">
+    <section class="section section--tinted" id="journey" aria-labelledby="journey-title">
       <div class="container">
         ${sectionHead('journey')}
         <div class="lanes">${JOURNEY_LANES.map(journeyLane)}</div>
