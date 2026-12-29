@@ -1,0 +1,51 @@
+/* Devices: the one the post is in stands in front, the others step back */
+.devices {
+  position: relative;
+  padding-block: 1.5rem 4.5rem;
+  padding-inline-start: 14%;
+}
+.device {
+  overflow: hidden;
+  box-shadow: var(--shadow-device);
+  transition: filter var(--ease), transform var(--ease);
+}
+.device:not(.is-active) { filter: brightness(0.78); }
+
+.device--browser { border-radius: 0.875rem; }
+.device--browser.is-active { transform: scale(1.03); }
+
+/* The public website: a smaller window in front of the dashboard */
+.device--site {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-start: 0;
+  width: 50%;
+  border: 0.25rem solid var(--surface);
+  border-radius: 0.75rem;
+  background: var(--surface);
+}
+.device--site img { border-radius: 0.5rem; }
+.device--site.is-active { transform: translateY(-0.75rem) scale(1.04); }
+
+.device--api {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 6%;
+  display: grid;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--field-deep);
+  color: var(--on-field);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+.device--api span { color: var(--on-field-soft); }
+.device--api.is-active { background: var(--accent); color: var(--on-accent); transform: scale(1.12); }
+.device--api.is-active span { color: inherit; }
+
+@media (max-width: 40rem) {
+  .devices { padding-block-end: 3rem; }
+  .device--site { border-width: 0.125rem; border-radius: 0.5rem; }
+  .device--site img { border-radius: 0.375rem; }
+  .device--api { padding: 0.5rem 0.875rem; font-size: 0.8125rem; }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "easy-solutions-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.js"
+  }
+}
